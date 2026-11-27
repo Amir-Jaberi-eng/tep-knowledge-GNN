@@ -1,21 +1,49 @@
-MIT License
+Academic and Non-Commercial Research License
 
 Copyright (c) 2026 Amir Jaberi
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+All rights reserved except as expressly granted below.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+**1. Academic and Non-Commercial Use**
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Permission is granted, free of charge, to use, reproduce, modify, and distribute the software and associated documentation solely for academic, educational, and non-commercial research purposes, subject to the following conditions.
+
+**2. Mandatory Attribution and Citation**
+
+Users must:
+
+- Acknowledge Amir Jaberi as the original author of the software.
+- Retain this copyright notice and license in all copies and derivative works.
+- Properly cite the original repository and its associated publications, where applicable, in any academic paper, thesis, report, or presentation resulting from the use of this software.
+- Clearly identify any modifications made to the original software.
+
+**3. Commercial Use Restrictions**
+
+Commercial or industrial use is prohibited without prior written permission from the copyright holder.
+
+This includes, but is not limited to:
+
+- Integration into commercial products or services.
+- Industrial research and development conducted for commercial purposes.
+- Paid consulting and commercial contracts involving the software.
+- Sale, commercial redistribution, or commercial sublicensing.
+- Commercial exploitation of derivative works incorporating the software.
+
+A separate written commercial licensing agreement must be obtained from the copyright holder before undertaking such activities.
+
+**4. Redistribution**
+
+Non-commercial redistribution is permitted only under the terms of this license. Recipients may not remove the original attribution or impose licensing terms that authorize commercial use without permission.
+
+**5. Third-Party Materials and Existing Rights**
+
+Third-party components remain subject to their respective licenses. This license does not revoke rights validly granted under previous licenses or restrict rights provided by applicable law or GitHub's Terms of Service.
+
+**6. Disclaimer**
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+For commercial licensing inquiries, please contact:
+
+Amir Jaberi
+[amir.jaberi.ai@]gmail.com
